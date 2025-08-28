@@ -1,14 +1,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   const hamburger = document.getElementById("hamburger");
   const navLinks = document.getElementById("navLinks");
-
-  if (!hamburger || !navLinks) {
-    console.error(
-      "Missing #hamburger or #navLinks — check IDs and that script runs after DOM"
-    );
-    return;
-  }
-
+  
   // accessibility: mark button/expanded state
   hamburger.setAttribute("role", "button");
   hamburger.setAttribute("tabindex", "0");
