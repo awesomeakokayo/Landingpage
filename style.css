@@ -26,6 +26,11 @@ body{
     border-radius: 16px;
     padding: 8px 20px;
 }
+#info{
+    margin-top:8px;
+    font-weight:500;
+    font-size:16px;
+}
 .menu:active{
     font-weight: 600;
 }
@@ -109,13 +114,17 @@ body{
     }
     .about-hero{
     width: 100%;
-}
-.cover-image{
-    width: 00%; 
-    height: auto;
-    background-size: cover; 
-    background-position: center;
-    background-repeat: no-repeat;
-    background-image: url("images/Big\ Shoes\ Hero.png")
-}
+    }
+    .cover-image{
+        width: 00%; 
+        height: auto;
+        background-size: cover; 
+        background-position: center;
+        background-repeat: no-repeat;
+        background-image: url("images/Big\ Shoes\ Hero.png")
+    }
+    #info{
+        color: grey;
+        font-size: 10px;
+    }
 }
